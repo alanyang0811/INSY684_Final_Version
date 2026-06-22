@@ -1,0 +1,6 @@
+trigger,status,evidence
+Feature drift,review,1 monitored features have medium/high drift.
+Prediction drift,review,Flagged-rate delta at threshold 0.30 is 6.0%.
+Segment mix drift,ok,Maximum selected-segment share delta is 1.8%.
+Performance floor,ok,Current holdout recall at threshold 0.30 is 61.5%; PR-AUC is 0.301.
+Campaign response,not measured,Campaign response data is not available in the current dataset; add this after deployment or experiment launch.

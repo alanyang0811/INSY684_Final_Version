@@ -1,0 +1,7 @@
+dataset,mean_score,median_score,p90_score,flagged_rate_030,flagged_rate_050,section,observed_churn_rate,n,threshold,accuracy,precision,recall,f1,roc_auc,pr_auc,average_precision
+baseline_train,0.2881,0.2167,0.603,0.2207,0.152,score,,,,,,,,,,
+current_holdout,0.2926,0.2499,0.5658,0.2805,0.1395,score,,,,,,,,,,
+baseline_train,,,,,,target,0.0893,6000.0,,,,,,,,
+current_holdout,,,,,,target,0.0895,2000.0,,,,,,,,
+baseline_train,,,,,,performance,,,0.3,0.8687,0.4048,1.0,0.5763,0.9999,0.9987,0.9987
+current_holdout,,,,,,performance,,,0.3,0.74,0.1961,0.6145,0.2973,0.7396,0.3011,0.3011

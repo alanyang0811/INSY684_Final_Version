@@ -1,0 +1,64 @@
+attribute,group,n,actual_churn_rate,flagged_rate,avg_churn_score,precision,recall,false_positive_rate,false_negative_rate
+gender,Female,937,0.0939,0.2753,0.2909,0.1977,0.5795,0.2438,0.4205
+gender,Male,996,0.0863,0.2831,0.2935,0.1915,0.6279,0.2505,0.3721
+gender,Other,67,0.0746,0.3134,0.3045,0.2381,1.0,0.2581,0.0
+age_group,18-24,345,0.0812,0.2928,0.2974,0.1485,0.5357,0.2713,0.4643
+age_group,25-34,609,0.0887,0.289,0.2936,0.1989,0.6481,0.2541,0.3519
+age_group,35-44,604,0.0844,0.2566,0.2841,0.2065,0.6275,0.2224,0.3725
+age_group,45-54,333,0.1201,0.2943,0.2982,0.2755,0.675,0.2423,0.325
+age_group,55-64,95,0.0632,0.2632,0.2999,0.04,0.1667,0.2697,0.8333
+country,Australia,88,0.1136,0.3409,0.3144,0.2333,0.7,0.2949,0.3
+country,Brazil,91,0.0659,0.2747,0.28,0.16,0.6667,0.2471,0.3333
+country,Canada,112,0.1071,0.2143,0.2796,0.25,0.5,0.18,0.5
+country,France,112,0.1161,0.1875,0.2657,0.1429,0.2308,0.1818,0.7692
+country,Germany,176,0.1023,0.2784,0.3037,0.2449,0.6667,0.2342,0.3333
+country,India,175,0.04,0.28,0.2945,0.102,0.7143,0.2619,0.2857
+country,Italy,46,0.0,0.2609,0.2903,0.0,0.0,0.2609,0.0
+country,Japan,72,0.1389,0.4028,0.3339,0.2414,0.7,0.3548,0.3
+country,Mexico,73,0.0411,0.2466,0.2836,0.1111,0.6667,0.2286,0.3333
+country,Netherlands,41,0.0732,0.2927,0.325,0.25,1.0,0.2368,0.0
+country,Singapore,30,0.0667,0.2667,0.2836,0.125,0.5,0.25,0.5
+country,South Korea,38,0.1316,0.2895,0.3031,0.2727,0.6,0.2424,0.4
+country,Spain,37,0.0541,0.2703,0.2775,0.1,0.5,0.2571,0.5
+country,United Kingdom,179,0.0838,0.3184,0.3048,0.193,0.7333,0.2805,0.2667
+country,United States,627,0.0989,0.2871,0.2892,0.2167,0.629,0.2496,0.371
+membership_tier,Free,1106,0.0949,0.2857,0.2974,0.1994,0.6,0.2527,0.4
+membership_tier,Gold,287,0.0941,0.3101,0.2963,0.2022,0.6667,0.2731,0.3333
+membership_tier,Platinum,176,0.0909,0.233,0.2789,0.2195,0.5625,0.2,0.4375
+membership_tier,Silver,431,0.0719,0.2668,0.2834,0.1739,0.6452,0.2375,0.3548
+acquisition_channel,Direct,207,0.0918,0.2705,0.2916,0.1786,0.5263,0.2447,0.4737
+acquisition_channel,Email Campaign,366,0.0984,0.2732,0.2893,0.18,0.5,0.2485,0.5
+acquisition_channel,Organic Search,568,0.0915,0.2817,0.2928,0.2062,0.6346,0.2461,0.3654
+acquisition_channel,Paid Ad,320,0.0812,0.2594,0.2843,0.1807,0.5769,0.2313,0.4231
+acquisition_channel,Referral,109,0.055,0.2661,0.2916,0.1379,0.6667,0.2427,0.3333
+acquisition_channel,Social Media,430,0.093,0.3093,0.3022,0.2256,0.75,0.2641,0.25
+preferred_device,Desktop,668,0.1003,0.265,0.2858,0.2203,0.5821,0.2296,0.4179
+preferred_device,Mobile,1100,0.09,0.2864,0.2976,0.1968,0.6263,0.2527,0.3737
+preferred_device,Tablet,232,0.056,0.2974,0.2886,0.1304,0.6923,0.274,0.3077
+preferred_payment_method,Bank Transfer,87,0.0575,0.3333,0.3138,0.1034,0.6,0.3171,0.4
+preferred_payment_method,Buy Now Pay Later,113,0.0619,0.292,0.3018,0.1212,0.5714,0.2736,0.4286
+preferred_payment_method,Credit Card,724,0.0953,0.2735,0.286,0.2172,0.6232,0.2366,0.3768
+preferred_payment_method,Cryptocurrency,34,0.1176,0.3824,0.3358,0.2308,0.75,0.3333,0.25
+preferred_payment_method,Debit Card,457,0.0897,0.291,0.298,0.1805,0.5854,0.262,0.4146
+preferred_payment_method,PayPal,366,0.0929,0.2596,0.2827,0.1895,0.5294,0.2319,0.4706
+preferred_payment_method,UPI / Digital Wallet,219,0.0868,0.274,0.3,0.25,0.7895,0.225,0.2105
+preferred_category,Automotive,47,0.1064,0.4255,0.3435,0.15,0.6,0.4048,0.4
+preferred_category,Beauty & Personal Care,157,0.0892,0.2803,0.2942,0.1818,0.5714,0.2517,0.4286
+preferred_category,Books,162,0.1173,0.3457,0.3088,0.2321,0.6842,0.3007,0.3158
+preferred_category,Clothing & Apparel,341,0.085,0.2551,0.2915,0.1609,0.4828,0.234,0.5172
+preferred_category,Electronics,357,0.0868,0.2521,0.2811,0.2111,0.6129,0.2178,0.3871
+preferred_category,Food & Grocery,116,0.0603,0.2759,0.2983,0.1562,0.7143,0.2477,0.2857
+preferred_category,Health & Wellness,92,0.1087,0.4022,0.322,0.1892,0.7,0.3659,0.3
+preferred_category,Home & Kitchen,213,0.0892,0.2254,0.2795,0.2708,0.6842,0.1804,0.3158
+preferred_category,Jewelry & Accessories,77,0.1039,0.2987,0.3091,0.1739,0.5,0.2754,0.5
+preferred_category,Office Supplies,50,0.14,0.36,0.2915,0.3333,0.8571,0.2791,0.1429
+preferred_category,Pet Supplies,75,0.12,0.2133,0.269,0.3125,0.5556,0.1667,0.4444
+preferred_category,Sports & Outdoors,140,0.0857,0.3,0.3031,0.1667,0.5833,0.2734,0.4167
+preferred_category,Toys & Games,134,0.0522,0.306,0.2848,0.0976,0.5714,0.2913,0.4286
+preferred_category,Travel & Luggage,39,0.0513,0.1795,0.2627,0.2857,1.0,0.1351,0.0
+segment_label,High-risk low-value light customers,443,0.1264,0.3612,0.3232,0.2125,0.6071,0.3256,0.3929
+segment_label,High-risk low-value light customers S4,358,0.1145,0.3073,0.3115,0.2545,0.6829,0.2587,0.3171
+segment_label,Lower-risk high-value frequent customers,405,0.0444,0.1259,0.2397,0.0784,0.2222,0.1214,0.7778
+segment_label,Lower-risk high-value frequent customers S5,82,0.0732,0.1951,0.2568,0.1875,0.5,0.1711,0.5
+segment_label,Moderate-risk mid-value regular customers,269,0.0818,0.2677,0.2867,0.1944,0.6364,0.2348,0.3636
+segment_label,Moderate-risk mid-value regular customers S2,443,0.0813,0.3431,0.3054,0.1776,0.75,0.3071,0.25

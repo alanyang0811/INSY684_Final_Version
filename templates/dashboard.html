@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>E-Commerce Churn Intelligence Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', path='styles.css') }}">
+    <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+  </head>
+  <body>
+    {% macro value_cell(value) -%}
+      {%- if value is none -%}
+        <span class="muted">N/A</span>
+      {%- elif value is number -%}
+        {{ "%.3f"|format(value) }}
+      {%- else -%}
+        {{ value }}
+      {%- endif -%}
+    {%- endmacro %}
+
+    {% macro data_table(dataset, table_id="", limit=none) -%}
+      {% if dataset.has_records %}
+        <div class="table-wrap">
+          <table{% if table_id %} id="{{ table_id }}"{% endif %}>
+            <thead>
+              <tr>
+                {% for column in dataset.columns %}
+                  <th>{{ column.replace("_", " ").title() }}</th>
+                {% endfor %}
+              </tr>
+            </thead>
+            <tbody>
+              {% set rows = dataset.records[:limit] if limit else dataset.records %}
+              {% for record in rows %}
+                <tr
+                  {% if record.get("severity") %}
+                    class="severity-{{ record.get('severity')|lower }}"
+                  {% endif %}
+                  {% if record.get("attribute") %}
+                    data-attribute="{{ record.get('attribute') }}"
+                  {% endif %}
+                >
+                  {% for column in dataset.columns %}
+                    <td>{{ value_cell(record.get(column)) }}</td>
+                  {% endfor %}
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      {% else %}
+        <p class="notice">{{ dataset.warning }}</p>
+      {% endif %}
+    {%- endmacro %}
+
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">INSY684 Final Project</p>
+        <h1>E-Commerce Churn Intelligence Dashboard</h1>
+        <p class="lede">
+          A FastAPI-served view of the generated churn modeling, explainability, fairness, and monitoring summaries.
+        </p>
+      </div>
+      <div class="status-pill">Generated CSV evidence only</div>
+    </header>
+
+    <main>
+      <section class="overview-grid" aria-label="Project overview">
+        <article class="overview-panel">
+          <h2>Project Overview</h2>
+          <p>
+            The business problem is customer churn in an e-commerce setting: identify customers at elevated risk
+            of leaving and translate risk into retention actions.
+          </p>
+          <dl class="definition-list">
+            <div>
+              <dt>Stakeholder</dt>
+              <dd>Marketing, retention, customer success, and product growth teams.</dd>
+            </div>
+            <div>
+              <dt>Model Objective</dt>
+              <dd>Produce customer-level churn scores that support prioritized outreach and budget-aware campaigns.</dd>
+            </div>
+          </dl>
+        </article>
+
+        <div class="metric-grid">
+          {% for card in metric_cards %}
+            <article class="metric-card">
+              <span>{{ card.label }}</span>
+              <strong>{{ card.value }}</strong>
+              <small>{{ card.note }}</small>
+            </article>
+          {% endfor %}
+        </div>
+      </section>
+
+      <section class="section-grid two-column">
+        <article class="panel">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Model Performance</p>
+              <h2>Model Comparison</h2>
+            </div>
+            {% if performance.path %}<span class="source-chip">{{ performance.path }}</span>{% endif %}
+          </div>
+          <div id="performance-chart" class="chart" aria-label="Model ROC-AUC and PR-AUC chart"></div>
+          {{ data_table(performance, limit=8) }}
+        </article>
+
+        <article class="panel">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Explainability</p>
+              <h2>Top Feature Importances</h2>
+            </div>
+            {% if feature_importance.path %}<span class="source-chip">{{ feature_importance.path }}</span>{% endif %}
+          </div>
+          <div id="importance-chart" class="chart" aria-label="Feature importance chart"></div>
+          {% if not feature_importance.has_records %}
+            <p class="notice">{{ feature_importance.warning }}</p>
+          {% endif %}
+        </article>
+      </section>
+
+      <section class="section-grid">
+        <article class="panel">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Customer Segmentation</p>
+              <h2>Segment Evidence</h2>
+            </div>
+          </div>
+          {% if segment_summary.has_records %}
+            {{ data_table(segment_summary) }}
+          {% else %}
+            <p class="notice">
+              No customer segment summary CSV was found. The dashboard is still showing the available segmentation
+              comparison evidence below.
+            </p>
+            {{ data_table(segmentation_comparison, limit=8) }}
+          {% endif %}
+        </article>
+      </section>
+
+      <section class="section-grid two-column">
+        <article class="panel">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Business Actions</p>
+              <h2>Retention Action Matrix</h2>
+            </div>
+            {% if action_matrix.path %}<span class="source-chip">{{ action_matrix.path }}</span>{% endif %}
+          </div>
+          {{ data_table(action_matrix) }}
+        </article>
+
+        <article class="panel">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Fairness</p>
+              <h2>Slice Review</h2>
+            </div>
+            {% if fairness.path %}<span class="source-chip">{{ fairness.path }}</span>{% endif %}
+          </div>
+          {% if fairness_attributes %}
+            <label class="filter-label" for="fairness-filter">Attribute</label>
+            <select id="fairness-filter">
+              <option value="all">All attributes</option>
+              {% for attribute in fairness_attributes %}
+                <option value="{{ attribute }}">{{ attribute.replace("_", " ").title() }}</option>
+              {% endfor %}
+            </select>
+          {% endif %}
+          {{ data_table(fairness, "fairness-table") }}
+        </article>
+      </section>
+
+      <section class="section-grid two-column">
+        <article class="panel">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Monitoring</p>
+              <h2>Drift Report</h2>
+            </div>
+            {% if drift.path %}<span class="source-chip">{{ drift.path }}</span>{% endif %}
+          </div>
+          <p class="section-note">Rows with medium or high PSI severity are highlighted for review.</p>
+          {{ data_table(drift) }}
+        </article>
+
+        <article class="panel">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Monitoring</p>
+              <h2>Summary Triggers</h2>
+            </div>
+            {% if monitoring_summary.path %}<span class="source-chip">{{ monitoring_summary.path }}</span>{% endif %}
+          </div>
+          {{ data_table(monitoring_summary) }}
+        </article>
+      </section>
+
+      <section class="next-steps">
+        <div>
+          <p class="eyebrow">Next Steps</p>
+          <h2>What Would Strengthen The Project</h2>
+        </div>
+        <ul>
+          <li>Collect campaign response data to validate whether outreach changes churn behavior.</li>
+          <li>Run A/B tests before claiming causal lift from retention actions.</li>
+          <li>Explore uplift modeling once treatment and control outcomes are available.</li>
+          <li>Investigate customer_rating missingness as a product or service signal.</li>
+          <li>Treat Cloud Run, scheduled retraining, and bucket ingestion as production extensions until implemented.</li>
+        </ul>
+      </section>
+    </main>
+
+    <script>
+      window.dashboardData = {
+        performance: {{ performance.records|tojson }},
+        featureImportance: {{ feature_importance.records|tojson }}
+      };
+    </script>
+    <script src="{{ url_for('static', path='dashboard.js') }}"></script>
+  </body>
+</html>

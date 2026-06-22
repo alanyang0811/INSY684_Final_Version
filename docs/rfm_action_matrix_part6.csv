@@ -1,0 +1,19 @@
+segment_label,risk_band,customers,actual_churn_rate,avg_churn_score,avg_spend,avg_recency,recommended_action
+High-risk low-value light customers,high,81,0.358,0.6084,303.6536,138.2593,Scalable win-back nudge; keep incentive cost controlled.
+Moderate-risk mid-value regular customers,high,34,0.3235,0.5949,387.9785,104.0,Priority retention outreach; use timely win-back offer or service recovery.
+High-risk low-value light customers S4,high,71,0.3099,0.5799,457.7493,100.1268,Scalable win-back nudge; keep incentive cost controlled.
+Moderate-risk mid-value regular customers S2,high,71,0.3099,0.6126,432.2659,109.2676,Priority retention outreach; use timely win-back offer or service recovery.
+Lower-risk high-value frequent customers S5,high,11,0.2727,0.6033,421.1018,124.6364,Priority relationship outreach; protect value before using discounts.
+Lower-risk high-value frequent customers,high,11,0.1818,0.5579,4097.4655,228.6364,Priority relationship outreach; protect value before using discounts.
+High-risk low-value light customers S4,medium,39,0.1538,0.3767,617.7669,51.7949,"Low-cost nudge, personalized recommendation, or offer test."
+Moderate-risk mid-value regular customers,medium,38,0.0789,0.3454,571.4745,51.1579,Targeted reminder and engagement message.
+High-risk low-value light customers,medium,79,0.0633,0.3546,564.9929,58.2658,"Low-cost nudge, personalized recommendation, or offer test."
+Moderate-risk mid-value regular customers S2,medium,81,0.0617,0.3458,589.5198,59.4444,Targeted reminder and engagement message.
+Lower-risk high-value frequent customers,medium,40,0.05,0.3365,5546.0905,61.95,"Targeted loyalty, cross-sell, and service check-in."
+Lower-risk high-value frequent customers S5,medium,5,0.0,0.3446,174.836,62.2,"Targeted loyalty, cross-sell, and service check-in."
+High-risk low-value light customers,low,283,0.0777,0.2328,791.6349,51.3004,Monitor with low-cost lifecycle messaging.
+High-risk low-value light customers S4,low,248,0.0524,0.2245,945.1901,47.8871,Monitor with low-cost lifecycle messaging.
+Lower-risk high-value frequent customers S5,low,66,0.0455,0.1924,1297.3355,45.9091,"Loyalty, cross-sell, and relationship-building."
+Moderate-risk mid-value regular customers,low,197,0.0406,0.2222,1301.1464,47.665,Monitor with low-cost lifecycle messaging.
+Lower-risk high-value frequent customers,low,354,0.0395,0.2188,3768.2949,52.8672,"Loyalty, cross-sell, and relationship-building."
+Moderate-risk mid-value regular customers S2,low,291,0.0309,0.2192,1340.6869,49.5842,Monitor with low-cost lifecycle messaging.

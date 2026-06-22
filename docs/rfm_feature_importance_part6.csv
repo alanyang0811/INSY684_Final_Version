@@ -1,0 +1,121 @@
+feature,importance
+days_since_last_purchase,0.11583929362981081
+total_orders,0.0869058197235101
+total_spend_usd,0.05960165955208177
+reviews_given,0.044066450311215095
+observed_recency_days,0.03760904248554059
+registration_age_days,0.037030756754468465
+avg_order_value_usd,0.033658184375465285
+total_session_minutes,0.032288428336092176
+observed_avg_order_value,0.03193834061798087
+observed_revenue,0.03157260081104151
+avg_session_minutes,0.030968608079143724
+observed_tenure_days,0.02943107125711761
+avg_discount_pct,0.02911253167836474
+age,0.02721025888110965
+avg_pages_before_purchase,0.02598477991336862
+avg_review_score,0.02547343394641258
+avg_delivery_days,0.02427486045553801
+wishlist_items,0.02341255140428057
+avg_customer_rating,0.02150281817707864
+observed_quantity,0.016058049763961687
+repeat_order_share,0.014446605421274065
+returns_made,0.012349658412100561
+product_diversity,0.009014037002927272
+category_diversity,0.00891944701701358
+observed_orders,0.008901334895388724
+segment_id,0.007602627768263884
+preferred_payment_method_Credit Card,0.005597588822005901
+preferred_device_Mobile,0.005570904471821316
+order_return_rate,0.005408818944167481
+newsletter_subscribed,0.005384670539336664
+acquisition_channel_Organic Search,0.0053502443310647135
+gender_Female,0.0053163523154200806
+dominant_device_Desktop,0.005258413866124485
+gender_Male,0.005098376194620011
+dominant_device_Mobile,0.004989557801593712
+country_United States,0.0049634267433224305
+membership_tier_Free,0.004629093534204018
+dominant_payment_method_Credit Card,0.004577085295945092
+preferred_device_Desktop,0.004430731903948197
+membership_tier_Silver,0.004192429814598375
+preferred_category_Electronics,0.0039319367679109835
+preferred_payment_method_Debit Card,0.0034459905529270413
+acquisition_channel_Email Campaign,0.003403561067407832
+orders_returned,0.003349637386957672
+segment_label_High-risk low-value light customers,0.0033248381559075413
+acquisition_channel_Social Media,0.003301202728244361
+dominant_category_Clothing & Apparel,0.003148192673312683
+membership_tier_Gold,0.003105386109621102
+segment_label_Lower-risk high-value frequent customers,0.0030177760346665207
+preferred_category_Books,0.0029354820225925547
+dominant_category_Electronics,0.002909940017859614
+acquisition_channel_Paid Ad,0.0027075790204683474
+preferred_payment_method_PayPal,0.0027001050041372673
+dominant_payment_method_Debit Card,0.002545074878083689
+preferred_category_Home & Kitchen,0.0024966954987888255
+preferred_device_Tablet,0.0023147119749401127
+segment_label_Moderate-risk mid-value regular customers S2,0.0022910109858765306
+acquisition_channel_Direct,0.002178126784999239
+dominant_category_Books,0.002154573406764949
+preferred_category_Clothing & Apparel,0.002118497655374746
+dominant_category_Beauty & Personal Care,0.0021092139818733808
+segment_label_High-risk low-value light customers S4,0.002004428440397544
+dominant_payment_method_PayPal,0.001878584515543585
+dominant_category_Automotive,0.0018690426553447234
+segment_label_Moderate-risk mid-value regular customers,0.0017597887720157302
+dominant_payment_method_Buy Now Pay Later,0.0017212515736098658
+country_India,0.0016995607832790986
+membership_tier_Platinum,0.0016159490689255601
+acquisition_channel_Referral,0.0015644476727110432
+country_Brazil,0.001480194617703773
+country_United Kingdom,0.0014679958074962204
+preferred_payment_method_UPI / Digital Wallet,0.001343790943827887
+preferred_payment_method_Bank Transfer,0.001340718292659431
+dominant_category_Home & Kitchen,0.0013345435441884663
+country_Germany,0.0013096095346507423
+dominant_payment_method_Bank Transfer,0.0012076853694542266
+preferred_category_Beauty & Personal Care,0.0011671986414975683
+preferred_category_Food & Grocery,0.0010431320272410074
+preferred_category_Sports & Outdoors,0.000988722600477682
+preferred_category_Jewelry & Accessories,0.0009856277728927743
+preferred_category_Automotive,0.0009757229028930721
+country_France,0.0009529845938019434
+dominant_device_Tablet,0.0009277020542339945
+preferred_payment_method_Buy Now Pay Later,0.0009242211499320015
+dominant_payment_method_UPI / Digital Wallet,0.0009133982902044221
+preferred_category_Toys & Games,0.0007907195264346773
+preferred_category_Health & Wellness,0.000707921932188657
+country_Canada,0.0006470900772116381
+dominant_category_Food & Grocery,0.0006460799672977193
+country_Australia,0.0006129269813306119
+country_Mexico,0.0006045120409508941
+preferred_payment_method_Cryptocurrency,0.0005930038294898987
+gender_Other,0.0005608033161602721
+dominant_category_Sports & Outdoors,0.0005515542317633946
+preferred_category_Office Supplies,0.0004975026540651067
+preferred_category_Pet Supplies,0.00047772985141837973
+country_Japan,0.0004381263018938429
+country_Netherlands,0.00042732609717997854
+country_Turkey,0.00037271876819656335
+country_Spain,0.0003668161604491045
+dominant_category_Health & Wellness,0.0003453575291732403
+country_South Korea,0.00031360387250762927
+dominant_category_Jewelry & Accessories,0.0003121272583384312
+dominant_category_Toys & Games,0.00030223337013424953
+dominant_payment_method_No observed orders,0.00029600375692916434
+preferred_category_Travel & Luggage,0.0002902314305170763
+dominant_device_No observed orders,0.00027846964045196793
+has_observed_orders,0.000255237903689523
+dominant_category_No observed orders,0.000232840476520419
+country_Italy,0.000186483522123433
+segment_label_Lower-risk high-value frequent customers S5,0.00017841266504126088
+country_Sweden,0.00017755915943008771
+country_UAE,0.00014621011530159862
+dominant_category_Office Supplies,0.0001173102882484002
+country_South Africa,8.561517707326738e-05
+country_Poland,7.450464044775947e-05
+country_Singapore,6.690267740215918e-05
+dominant_category_Travel & Luggage,5.6632444622859746e-05
+dominant_category_Pet Supplies,5.116976600250157e-05
+dominant_payment_method_Cryptocurrency,3.14829875938232e-05

@@ -1,0 +1,50 @@
+method,variant,n_clusters,noise_pct,silhouette,davies_bouldin,calinski_harabasz,churn_rate_range,min_cluster_pct,max_cluster_pct,business_note,inertia,bic,valid_for_business,metric_rank
+UMAP + KMeans,k=6,6,0.0,0.4326953887939453,0.7116655954907571,9139.451489563718,0.05296135528237725,0.041625,0.220875,Nonlinear projection plus centroids; good visual separation but less direct feature-space explanation.,,,True,1.0
+UMAP + KMeans,k=5,5,0.0,0.41968509554862976,0.7594632579775469,8538.59314788774,0.046702491605008764,0.141375,0.253125,Nonlinear projection plus centroids; good visual separation but less direct feature-space explanation.,,,True,2.0
+UMAP + KMeans,k=7,7,0.0,0.4102705121040344,0.7887575660358302,9105.672759636213,0.05529714129033636,0.04125,0.192875,Nonlinear projection plus centroids; good visual separation but less direct feature-space explanation.,,,True,3.0
+UMAP + KMeans,k=8,8,0.0,0.4092083275318146,0.7995628798691216,9284.89368243629,0.08923781176013565,0.04125,0.160625,Nonlinear projection plus centroids; good visual separation but less direct feature-space explanation.,,,True,4.0
+UMAP + KMeans,k=2,2,0.0,0.40869489312171936,0.9235025872823864,7727.068072591163,0.012273641233673,0.477625,0.522375,Nonlinear projection plus centroids; good visual separation but less direct feature-space explanation.,,,True,5.0
+UMAP + KMeans,k=4,4,0.0,0.3954189419746399,0.7998516132335372,7357.842989907558,0.045368000125125776,0.1925,0.311375,Nonlinear projection plus centroids; good visual separation but less direct feature-space explanation.,,,True,6.0
+UMAP + KMeans,k=3,3,0.0,0.3464151620864868,0.9726687427228354,6828.919037035366,0.033732284393924256,0.323,0.341,Nonlinear projection plus centroids; good visual separation but less direct feature-space explanation.,,,True,7.0
+KMeans,k=3,3,0.0,0.15909765327667544,1.8641975784455258,1329.3639900163944,0.029986044034099213,0.155875,0.428875,Stable centroid baseline; easiest to explain and deploy.,102066.45971738342,,True,13.0
+KMeans,k=2,2,0.0,0.1517533674865371,2.1628405968888447,1476.7586063250128,0.000837027548270669,0.49325,0.50675,Stable centroid baseline; easiest to explain and deploy.,114802.8793932547,,True,14.0
+Agglomerative,clusters=2,2,0.0,0.12106442931580921,2.5858649848092408,1008.5471136653944,0.012661143233269362,0.396125,0.603875,Hierarchical structure; useful for dendrogram-style interpretation.,,,True,15.0
+KMeans,k=7,7,0.0,0.11707314028549472,1.9444387982203406,812.0046373963761,0.03586716681376875,0.038125,0.301875,Stable centroid baseline; easiest to explain and deploy.,84496.35825428422,,True,16.0
+KMeans,k=5,5,0.0,0.11401808989741717,2.0749641363150095,960.5092347792141,0.029066404318766947,0.089875,0.341375,Stable centroid baseline; easiest to explain and deploy.,91857.55302972018,,True,17.0
+KMeans,k=6,6,0.0,0.11382470679374436,1.95545179560881,872.6797079464516,0.03309553233719058,0.0675,0.31125,Stable centroid baseline; easiest to explain and deploy.,87978.40966435368,,True,18.0
+KMeans,k=8,8,0.0,0.10920908451322314,2.0280551861906115,765.3567269308714,0.033861480663549826,0.03525,0.277375,Stable centroid baseline; easiest to explain and deploy.,81419.7215749651,,True,19.0
+KMeans,k=4,4,0.0,0.10884390339204064,2.1684534346217936,1100.0366805633275,0.031241090146750528,0.140625,0.3975,Stable centroid baseline; easiest to explain and deploy.,96268.19573161782,,True,20.0
+Agglomerative,clusters=3,3,0.0,0.10613760568412538,2.0954709591450347,953.7753556882515,0.028339258999642458,0.176,0.603875,Hierarchical structure; useful for dendrogram-style interpretation.,,,True,21.0
+Gaussian Mixture,components=2,2,0.0,0.10481568170827689,3.079803953031803,233.03966831976,0.014189739017188577,0.08025,0.91975,Soft probabilistic clusters; BIC helps compare component counts.,,216809.82765684038,True,22.0
+Agglomerative,clusters=6,6,0.0,0.07615564675787827,2.2111510121529574,656.2583130493222,0.040922211573566986,0.046,0.342375,Hierarchical structure; useful for dendrogram-style interpretation.,,,True,25.0
+Gaussian Mixture,components=3,3,0.0,0.07380467020348316,3.0233107685852105,450.89291827712435,0.04052128282354882,0.06825,0.528875,Soft probabilistic clusters; BIC helps compare component counts.,,186607.588084922,True,26.0
+Agglomerative,clusters=5,5,0.0,0.07321554840727741,2.297304560902638,721.8206678013555,0.03919508185329315,0.0815,0.388375,Hierarchical structure; useful for dendrogram-style interpretation.,,,True,27.0
+Agglomerative,clusters=4,4,0.0,0.06583945399041373,2.32104779055639,816.7470776611386,0.035837663849186185,0.134,0.469875,Hierarchical structure; useful for dendrogram-style interpretation.,,,True,28.0
+Gaussian Mixture,components=5,5,0.0,0.02979207241064393,4.933015866220549,352.5606823536102,0.013867286187197583,0.05425,0.527125,Soft probabilistic clusters; BIC helps compare component counts.,,74044.3034916585,True,29.0
+Gaussian Mixture,components=4,4,0.0,0.01768927820789764,4.2837277045804045,433.61276411640375,0.03719648426784386,0.061625,0.592625,Soft probabilistic clusters; BIC helps compare component counts.,,139877.99535133893,True,30.0
+DBSCAN,"eps=1.5, min_samples=25",2,0.852875,0.334409566559803,0.9975184300566798,569.734857682167,0.0038967387727858183,0.18946474086661003,0.81053525913339,Density-based outlier detection; useful if noise customers are meaningful.,,,False,8.0
+DBSCAN,"eps=2.5, min_samples=10",2,0.122,0.33290555791634285,0.9555492932332517,103.94771167074892,0.02653755644597086,0.005125284738041002,0.994874715261959,Density-based outlier detection; useful if noise customers are meaningful.,,,False,9.0
+DBSCAN,"eps=3.0, min_samples=25",2,0.062625,0.32164388026512075,0.9517580269233021,87.36799193613089,0.03821815990357573,0.004267235631417523,0.9957327643685825,Density-based outlier detection; useful if noise customers are meaningful.,,,False,10.0
+DBSCAN,"eps=1.25, min_samples=10",3,0.927,0.26855104351995734,1.2970726715585768,385.49918516886055,0.027593254982115484,0.2602739726027397,0.386986301369863,Density-based outlier detection; useful if noise customers are meaningful.,,,False,11.0
+DBSCAN,"eps=1.5, min_samples=50",4,0.95475,0.2593219079493267,1.5623277431499192,200.35428607805628,0.06938159879336349,0.1408839779005525,0.4972375690607735,Density-based outlier detection; useful if noise customers are meaningful.,,,False,12.0
+Agglomerative,clusters=8,8,0.0,0.08102928393728129,2.099179809293862,569.7389135704237,0.046514389576537,0.0125,0.292125,Hierarchical structure; useful for dendrogram-style interpretation.,,,False,23.0
+Agglomerative,clusters=7,7,0.0,0.07946471751386656,2.097196504228911,609.4115342575166,0.043517690444848614,0.0125,0.342375,Hierarchical structure; useful for dendrogram-style interpretation.,,,False,24.0
+Gaussian Mixture,components=7,7,0.0,0.01115762769952823,3.9626208947075687,278.7151311917676,0.054613935969868174,0.0175,0.511375,Soft probabilistic clusters; BIC helps compare component counts.,,60714.41840435128,False,31.0
+Gaussian Mixture,components=6,6,0.0,0.010509003460008472,3.8818457512702103,302.8985856832896,0.0518198726564303,0.016125,0.527125,Soft probabilistic clusters; BIC helps compare component counts.,,65961.19694136591,False,32.0
+Gaussian Mixture,components=8,8,0.0,-0.0044457598489748215,3.6701360715760725,267.278042431298,0.061943889827471454,0.012375,0.52875,Soft probabilistic clusters; BIC helps compare component counts.,,65522.911108955035,False,33.0
+DBSCAN,"eps=1.5, min_samples=10",4,0.742125,-0.02381067192602796,1.626189348455558,24.301816380824118,0.1341991341991342,0.005332040717401842,0.9650993698497334,Density-based outlier detection; useful if noise customers are meaningful.,,,False,34.0
+DBSCAN,"eps=0.75, min_samples=10",1,0.998,,,,,,,Density-based outlier detection; useful if noise customers are meaningful.,,,False,
+DBSCAN,"eps=0.75, min_samples=25",0,1.0,,,,,,,Density-based outlier detection; useful if noise customers are meaningful.,,,False,
+DBSCAN,"eps=0.75, min_samples=50",0,1.0,,,,,,,Density-based outlier detection; useful if noise customers are meaningful.,,,False,
+DBSCAN,"eps=1.0, min_samples=10",1,0.984625,,,,,,,Density-based outlier detection; useful if noise customers are meaningful.,,,False,
+DBSCAN,"eps=1.0, min_samples=25",1,0.996,,,,,,,Density-based outlier detection; useful if noise customers are meaningful.,,,False,
+DBSCAN,"eps=1.0, min_samples=50",0,1.0,,,,,,,Density-based outlier detection; useful if noise customers are meaningful.,,,False,
+DBSCAN,"eps=1.25, min_samples=25",1,0.982125,,,,,,,Density-based outlier detection; useful if noise customers are meaningful.,,,False,
+DBSCAN,"eps=1.25, min_samples=50",1,0.9935,,,,,,,Density-based outlier detection; useful if noise customers are meaningful.,,,False,
+DBSCAN,"eps=2.0, min_samples=10",1,0.331875,,,,,,,Density-based outlier detection; useful if noise customers are meaningful.,,,False,
+DBSCAN,"eps=2.0, min_samples=25",1,0.409125,,,,,,,Density-based outlier detection; useful if noise customers are meaningful.,,,False,
+DBSCAN,"eps=2.0, min_samples=50",1,0.498625,,,,,,,Density-based outlier detection; useful if noise customers are meaningful.,,,False,
+DBSCAN,"eps=2.5, min_samples=25",1,0.166625,,,,,,,Density-based outlier detection; useful if noise customers are meaningful.,,,False,
+DBSCAN,"eps=2.5, min_samples=50",1,0.204875,,,,,,,Density-based outlier detection; useful if noise customers are meaningful.,,,False,
+DBSCAN,"eps=3.0, min_samples=10",1,0.04675,,,,,,,Density-based outlier detection; useful if noise customers are meaningful.,,,False,
+DBSCAN,"eps=3.0, min_samples=50",1,0.0805,,,,,,,Density-based outlier detection; useful if noise customers are meaningful.,,,False,

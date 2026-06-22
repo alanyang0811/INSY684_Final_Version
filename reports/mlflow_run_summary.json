@@ -1,0 +1,32 @@
+[
+  {
+    "model": "dummy_majority",
+    "run_id": "36e14fd4542f4872b07ca5b96d5ec9ac",
+    "artifact_uri": "file:///C:/Users/richa/dev/INSY684_V1/mlruns/1/36e14fd4542f4872b07ca5b96d5ec9ac/artifacts"
+  },
+  {
+    "model": "logistic_regression",
+    "run_id": "bffea7ad35d9449e9da8e4a4d1e98ce4",
+    "artifact_uri": "file:///C:/Users/richa/dev/INSY684_V1/mlruns/1/bffea7ad35d9449e9da8e4a4d1e98ce4/artifacts"
+  },
+  {
+    "model": "random_forest",
+    "run_id": "f87a400cae0e440da4be4bf84d587b8f",
+    "artifact_uri": "file:///C:/Users/richa/dev/INSY684_V1/mlruns/1/f87a400cae0e440da4be4bf84d587b8f/artifacts"
+  },
+  {
+    "model": "extra_trees",
+    "run_id": "ab724304bd5f412dbf9f1e1110687828",
+    "artifact_uri": "file:///C:/Users/richa/dev/INSY684_V1/mlruns/1/ab724304bd5f412dbf9f1e1110687828/artifacts"
+  },
+  {
+    "model": "xgboost",
+    "run_id": "d13029fcc55e48ffab02dca04ac6cedc",
+    "artifact_uri": "file:///C:/Users/richa/dev/INSY684_V1/mlruns/1/d13029fcc55e48ffab02dca04ac6cedc/artifacts"
+  },
+  {
+    "model": "lightgbm",
+    "run_id": "abb5bb795d3a4cb2a0f2704b6b0be88d",
+    "artifact_uri": "file:///C:/Users/richa/dev/INSY684_V1/mlruns/1/abb5bb795d3a4cb2a0f2704b6b0be88d/artifacts"
+  }
+]

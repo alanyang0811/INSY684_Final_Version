@@ -1,0 +1,10 @@
+attribute,groups,min_n,flagged_rate_gap,recall_gap,fpr_gap,avg_score_gap
+preferred_category,14,39,0.246,0.5172,0.2697,0.0808
+segment_label,6,82,0.2353,0.5278,0.2042,0.0835
+country,15,30,0.2153,1.0,0.1748,0.0682
+preferred_payment_method,7,34,0.1228,0.2601,0.1083,0.0531
+membership_tier,4,176,0.0771,0.1042,0.0731,0.0185
+acquisition_channel,6,109,0.0499,0.25,0.0328,0.0179
+gender,3,67,0.0381,0.4205,0.0143,0.0136
+age_group,5,95,0.0377,0.5083,0.0489,0.0158
+preferred_device,3,232,0.0324,0.1102,0.0444,0.0118
